@@ -1,0 +1,24 @@
+# Maven
+target/
+.mvn/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Database volumes
+volume-data/
+*.sock
+
+# IDE
+.idea/
+.vscode/
